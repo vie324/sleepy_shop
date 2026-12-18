@@ -581,6 +581,22 @@
     color: var(--ink-300);
     margin: 4px 0 18px;
   }
+  .store-notice {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: -4px 0 18px;
+    padding: 12px 16px;
+    border: 1px solid rgba(217, 188, 122, 0.55);
+    border-radius: 12px;
+    background: rgba(217, 188, 122, 0.1);
+    color: var(--gold-300);
+    font-size: 14.5px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    line-height: 1.6;
+  }
+  .store-notice svg { flex-shrink: 0; }
 
   .store-catch {
     font-family: var(--serif);
@@ -845,7 +861,7 @@
 
       <div class="store-grid">
 
-        <!-- 恵比寿駅前店 -->
+        <!-- 恵比寿駅前店（12/15で営業終了。12/16より代官山サロンでご案内） -->
         <article class="store-card reveal" data-region="tokyo" id="store-ebisu">
           <div class="store-top">
             <span class="area-chip">東京・恵比寿</span>
@@ -853,16 +869,20 @@
           </div>
           <h3>恵比寿駅前店</h3>
           <p class="store-fullname">睡眠整体ドライヘッドスパサロン SLEEPY 恵比寿駅前店</p>
+          <p class="store-notice">
+            <svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.2v4"/><circle cx="8" cy="4.8" r="0.5" fill="currentColor" stroke="none"/></svg>
+            12/16より代官山サロンでご案内
+          </p>
           <p class="store-catch">「脳」と自律神経に働きかけ、深い眠りとクリアな心を取り戻す</p>
           <p class="store-concept">独自の「睡眠矯正」メソッドで睡眠の質を改善するドライヘッドスパサロン。乱れた自律神経を整え、脳を深い休息へと導くことで、本来の「眠る力」を呼び覚まします。</p>
           <dl class="store-info">
             <dt>住所</dt>
-            <dd>〒150-0021 東京都渋谷区恵比寿西1-8-7 見須ビル7F</dd>
+            <dd>〒150-0021 東京都渋谷区恵比寿西2-20-15 solstice代官山 2F</dd>
             <dt>アクセス</dt>
             <dd>
               <ul class="access-list">
-                <li>東京メトロ日比谷線 恵比寿駅 2番出口 徒歩1分</li>
-                <li>JR恵比寿駅 西口 徒歩3分</li>
+                <li>東急東横線 代官山駅 徒歩2分</li>
+                <li>JR恵比寿駅 西口 徒歩10分</li>
               </ul>
             </dd>
             <dt>営業時間</dt>
@@ -886,7 +906,7 @@
               <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 7h12M6 1v3M10 1v3"/></svg>
               ホットペッパーで予約
             </a>
-            <a class="btn btn-ghost" href="https://maps.app.goo.gl/K6ALcfTQUxh4v4na6" target="_blank" rel="noopener">
+            <a class="btn btn-ghost" href="https://maps.app.goo.gl/BfDxo7phgKAYH1sr7" target="_blank" rel="noopener">
               <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 14.5s-4.5-4.2-4.5-7.5a4.5 4.5 0 0 1 9 0c0 3.3-4.5 7.5-4.5 7.5z"/><circle cx="8" cy="7" r="1.7"/></svg>
               Googleマップで見る
             </a>
@@ -905,7 +925,7 @@
           <p class="store-concept">頭蓋骨・筋肉・リンパにアプローチする独自の睡眠施術「脳内マッサージ」で、頭の歪みと筋肉の緊張を解消する極上のヘッドスパ体験をお届けします。</p>
           <dl class="store-info">
             <dt>住所</dt>
-            <dd>〒150-0021 東京都渋谷区恵比寿西2-20-15 solstice代官山 B1</dd>
+            <dd>〒150-0021 東京都渋谷区恵比寿西2-20-15 solstice代官山 2F</dd>
             <dt>アクセス</dt>
             <dd>
               <ul class="access-list">
@@ -1082,7 +1102,7 @@
               <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 7h12M6 1v3M10 1v3"/></svg>
               ホットペッパーで予約
             </a>
-            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%9A%E5%8A%B4%E7%94%BA4-3-1%20%E3%83%87%E3%82%A3%E3%82%A2%E3%82%B3%E3%83%BC%E3%83%88%E3%82%BB%E3%83%B3%E3%83%90" target="_blank" rel="noopener">
+            <a class="btn btn-ghost" href="https://share.google/q1wArXeEyiXzd9HbY" target="_blank" rel="noopener">
               <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 14.5s-4.5-4.2-4.5-7.5a4.5 4.5 0 0 1 9 0c0 3.3-4.5 7.5-4.5 7.5z"/><circle cx="8" cy="7" r="1.7"/></svg>
               Googleマップで見る
             </a>
